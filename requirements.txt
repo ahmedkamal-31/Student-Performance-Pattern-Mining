@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+matplotlib
+openpyxl
+scikit-learn
+mlxtend
+joblib
+jupyter

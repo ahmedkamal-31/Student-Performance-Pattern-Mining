@@ -1,0 +1,11 @@
+Download the CSV from:
+https://huggingface.co/datasets/OmegaYoel/Student_Performance
+
+Open the Files tab and download:
+student_performance_prediction (2).csv
+
+Rename it to:
+student_performance.csv
+
+Place it in this folder:
+Student_Performance_Mining/dataset/
